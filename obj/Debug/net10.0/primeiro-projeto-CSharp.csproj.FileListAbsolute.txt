@@ -1,0 +1,15 @@
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.AssemblyInfoInputs.cache
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.AssemblyInfo.cs
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.csproj.CoreCompileInputs.cache
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.sourcelink.json
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/bin/Debug/net10.0/primeiro-projeto-CSharp
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/bin/Debug/net10.0/primeiro-projeto-CSharp.deps.json
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/bin/Debug/net10.0/primeiro-projeto-CSharp.runtimeconfig.json
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/bin/Debug/net10.0/primeiro-projeto-CSharp.dll
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/bin/Debug/net10.0/primeiro-projeto-CSharp.pdb
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.dll
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/refint/primeiro-projeto-CSharp.dll
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.pdb
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/primeiro-projeto-CSharp.genruntimeconfig.cache
+/Users/sandlermaciel/Developer/repositorioSandlerJr/ProjetosDEV/Particulares/primeiro-projeto-CSharp/obj/Debug/net10.0/ref/primeiro-projeto-CSharp.dll
